@@ -1,0 +1,41 @@
+{
+  "backbone": "MobileNetV2 (Siamese CNN + Fine-Tuning)",
+  "embedding_dim": 128,
+  "num_brands": 12,
+  "brands": [
+    "dropbox",
+    "edevlet",
+    "facebook",
+    "github",
+    "google",
+    "instagram",
+    "linkedin",
+    "microsoft",
+    "netflix",
+    "spotify",
+    "steam",
+    "wikipedia"
+  ],
+  "num_train_pairs": 576,
+  "num_test_pairs": 240,
+  "epochs": 8,
+  "final_test_loss": 0.0207,
+  "optimal_threshold": 0.72,
+  "accuracy": 0.9708,
+  "precision": 0.9449,
+  "recall": 1.0,
+  "f1_score": 0.9717,
+  "roc_auc": 0.993,
+  "mean_positive_similarity": 0.9407,
+  "mean_negative_similarity": 0.2631,
+  "confusion_matrix": [
+    [
+      113,
+      7
+    ],
+    [
+      0,
+      120
+    ]
+  ]
+}

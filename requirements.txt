@@ -1,0 +1,12 @@
+torch
+torchvision
+streamlit
+playwright
+pillow
+numpy
+scikit-learn
+matplotlib
+seaborn
+tldextract
+nbformat
+ipykernel

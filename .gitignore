@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Augmented training dataset (can be regenerated from data/raw/)
+data/dataset/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
